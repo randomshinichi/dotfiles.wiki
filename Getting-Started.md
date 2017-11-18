@@ -1,5 +1,5 @@
 Welcome to the dotfiles wiki!
-The concept of this dotfiles is to setup a git bare repository in ~/.dotfiles, and then checkout a branch into your actual home.
+The concept of this dotfiles is to setup a git bare repository in ~/.dotfiles, and then checkout a branch into your actual home. [Source](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/)
 
 To clone this repository, do so:
 
