@@ -3,7 +3,7 @@ The concept of this dotfiles is to setup a git bare repository in ~/.dotfiles, a
 
 To clone this repository, do so:
 
-    git clone --bare <git-repo-url> $HOME/.cfg
+    git clone --bare <git-repo-url> $HOME/.dotfiles
 
 Otherwise, here's how it was created:
 
